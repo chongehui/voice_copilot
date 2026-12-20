@@ -17,9 +17,9 @@ Tick a box by changing `[ ]` to `[x]`. Commit after each step.
 - [x] `data/discovery_call.md` (Malaysian telco, recontracting/upsell)
 
 ## Step 2 – Skill 1: transcript → bot spec
-- [ ] `skills/transcript-to-spec/SKILL.md`
-- [ ] `src/run_skill.py`
-- [ ] `outputs/bot_spec.md` generated
+- [x] `skills/transcript-to-spec/SKILL.md`
+- [x] `src/run_skill.py`
+- [x] `outputs/bot_spec.md` generated
 
 ## Step 3 – Skill 2: spec → system prompt + tests
 - [ ] `skills/spec-to-prompt/SKILL.md`
