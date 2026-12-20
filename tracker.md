@@ -8,13 +8,13 @@ Tick a box by changing `[ ]` to `[x]`. Commit after each step.
 - [x] `code` command and Git identity set
 - [x] Repo created on GitHub and cloned
 - [x] Folder structure agreed
-- [ ] Virtual environment created (`.venv`)
-- [ ] `requirements.txt` added and installed
-- [ ] `.env` gitignored and `.env.example` added
-- [ ] First commit pushed
+- [x] Virtual environment created (`.venv`)
+- [x] `requirements.txt` added and installed
+- [x] `.env` gitignored and `.env.example` added
+- [x] First commit pushed
 
 ## Step 1 – Discovery transcript
-- [ ] `data/discovery_call.md` (Malaysian telco, recontracting/upsell)
+- [x] `data/discovery_call.md` (Malaysian telco, recontracting/upsell)
 
 ## Step 2 – Skill 1: transcript → bot spec
 - [ ] `skills/transcript-to-spec/SKILL.md`
@@ -43,7 +43,7 @@ Tick a box by changing `[ ]` to `[x]`. Commit after each step.
 - [ ] `src/load_db.py` loads results into SQLite
 - [ ] `sql/queries.sql`: pass rate by scenario; most common failure reason; average turns per call
 
-## Step 8 – Measure
+## Step 8 – Measure (skipped: focus is the self-healing loop)
 - [ ] Timed writing spec + prompt by hand
 - [ ] Timed the pipeline run
 - [ ] `docs/timing.md` with the build-time cut
