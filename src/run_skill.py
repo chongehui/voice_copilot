@@ -20,6 +20,7 @@ def run_skill(skill_path, input_path, output_path):
     skill = Path(skill_path).read_text()      # the instructions
     user_input = Path(input_path).read_text() # the material to work on
 
+    print(f"Asking Claude ({MODEL})... this can take a few minutes.")
     start = time.perf_counter()
     response = client.messages.create(
         model=MODEL,
