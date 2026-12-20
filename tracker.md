@@ -22,8 +22,9 @@ Tick a box by changing `[ ]` to `[x]`. Commit after each step.
 - [x] `outputs/bot_spec.md` generated
 
 ## Step 3 – Skill 2: spec → system prompt + tests
-- [ ] `skills/spec-to-prompt/SKILL.md`
-- [ ] `outputs/system_prompt.md`
+- [x] `skills/spec-to-prompt/SKILL.md`
+- [x] `outputs/system_prompt.md`
+- [ ] `skills/spec-to-tests/SKILL.md`
 - [ ] `outputs/test_cases.json` (10 scenarios)
 
 ## Step 4 – Simulator

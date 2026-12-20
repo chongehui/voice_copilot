@@ -5,7 +5,7 @@ A small working "bot-building copilot" for voice-AI contact-centre agents (text 
 
 1. **Discovery transcript** – `data/discovery_call.md` (fictional Malaysian telco Kenari Mobile; outbound recontracting/upsell calls)
 2. **Skill 1: transcript → bot spec** – `skills/transcript-to-spec/SKILL.md`
-3. **Skill 2: spec → system prompt + 10 test scenarios** – `skills/spec-to-prompt/SKILL.md`
+3. **Skills 2 and 3: spec → system prompt + 10 test scenarios** – `skills/spec-to-prompt/SKILL.md` writes the prompt and `skills/spec-to-tests/SKILL.md` writes the tests. They are separate so the tests are written from the spec alone, without seeing the prompt.
 4. **Simulator** – an LLM plays the customer for each scenario and talks to the bot; transcripts saved (`src/simulate.py`)
 5. **Evaluator** – LLM-as-judge scores each transcript against the spec (`src/evaluate.py`)
 6. **Self-healing loop** – analyse failed tests, propose a prompt fix, re-run, compare before/after; a human approves the change (`src/heal.py`)
@@ -27,7 +27,8 @@ voice_copilot/
 ├── data/discovery_call.md
 ├── skills/
 │   ├── transcript-to-spec/SKILL.md
-│   └── spec-to-prompt/SKILL.md
+│   ├── spec-to-prompt/SKILL.md
+│   └── spec-to-tests/SKILL.md
 ├── outputs/                # bot_spec.md, system_prompt.md, test_cases.json
 ├── src/                    # run_skill.py, simulate.py, evaluate.py, heal.py, load_db.py
 ├── sql/queries.sql
