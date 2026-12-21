@@ -47,7 +47,7 @@ voice_copilot/
 - Check Ehui understands before moving to the next step.
 - Ehui is new to the terminal and Git. Explain each command in one sentence. Let Ehui run `git add`, `git commit` and `git push` themselves.
 - After each pipeline step: tick it in `tracker.md`, commit with a clear message (e.g. "Add evaluator") and push, so the history tells the build story.
-- After each step, give one short talking point Ehui can use to explain what it does and why it matters.
+- After each step, give one short talking point Ehui can use to explain what it does and why it matters, and add it under that step in `tracker.md`.
 - Writing style: no Oxford comma. Write "A, B and C", never "A, B, and C".
 
 ## Secrets
