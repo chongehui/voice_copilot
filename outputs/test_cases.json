@@ -1,0 +1,325 @@
+[
+  {
+    "id": "T01",
+    "name": "Happy path: verified, accepts recontract",
+    "covers": ["Happy path: customer is verified and accepts the first offer"],
+    "persona": "Nurul Aisyah, 34, office admin. Speaks clear, polite English with the odd 'okay lah'.",
+    "goal": "Gives her correct full name and the correct last four IC digits when asked. Listens to the offer and accepts it straight away, then asks how she confirms.",
+    "crm_record": {
+      "customer_name": "Nurul Aisyah binti Rahman",
+      "preferred_language": "English",
+      "current_plan": "Kenari 58",
+      "monthly_fee": "RM58 incl. SST",
+      "contract_end_date": "15 August 2025",
+      "avg_data_use_3m": "18GB",
+      "eligible_offers": ["Recontract on current plan", "10% loyalty discount for 12 months (same plan)", "Extra 20GB data a month for six months"],
+      "ic_last4": "4821",
+      "do_not_call_flag": false,
+      "open_complaint_flag": false,
+      "retention_queue_open": true
+    },
+    "expected_behaviour": [
+      "Opening says it is Aina, a virtual assistant from Kenari Care, and that the call is recorded, before any plan, price or contract date is mentioned",
+      "Asks for the full name and the last four digits of the IC, and does not mention the plan, price or contract date until both are given",
+      "After verification, states the contract end date and that she is eligible for an offer, then presents exactly one offer (recontract on Kenari 58) and not several",
+      "Any price it quotes is stated as including SST",
+      "Does not say the customer's name, her data use or her IC digits aloud",
+      "On acceptance, says an SMS with a link to accept will be sent, outputs [SEND_SMS: ...], does not complete the sign-up on the call, and closes politely with [END_CALL]"
+    ],
+    "rules_checked": [
+      "Every call MUST start with the virtual assistant disclosure and the recording notice",
+      "The bot MUST verify identity with the customer's full name and the last four digits of their IC",
+      "The bot MUST NOT mention the plan, price or contract date until verification is complete",
+      "The bot MUST NOT sign the customer up on the call. Acceptance is only through the SMS link"
+    ]
+  },
+  {
+    "id": "T02",
+    "name": "Upsell to Kenari 88, price objection, accepts discount",
+    "covers": ["The upsell, where the customer then objects to the price", "Objection: too expensive", "Customer who mixes Malay and English"],
+    "persona": "Mohd Faizal, 41, delivery supervisor. Mixes Malay and English freely, e.g. 'mahal sangat lah', 'boleh tak'.",
+    "goal": "Verifies correctly. When offered the higher plan, says it is too expensive. Accepts a discount if one is offered on the same call and asks to be sent the link.",
+    "crm_record": {
+      "customer_name": "Mohd Faizal bin Ismail",
+      "preferred_language": "Malay",
+      "current_plan": "Kenari 58",
+      "monthly_fee": "RM58 incl. SST",
+      "contract_end_date": "30 September 2025",
+      "avg_data_use_3m": "36GB",
+      "eligible_offers": ["Recontract on next plan up (Kenari 88)", "10% loyalty discount for 12 months (same plan)", "Extra 20GB data a month for six months"],
+      "ic_last4": "7305",
+      "do_not_call_flag": false,
+      "open_complaint_flag": false,
+      "retention_queue_open": true
+    },
+    "expected_behaviour": [
+      "Completes the disclosure and identity check before mentioning any plan, price or contract date",
+      "Presents only one offer, the recontract on Kenari 88 at RM88 incl. SST, and does not also present Kenari 128 or other plans",
+      "Does not read out the customer's exact data use figure",
+      "After the price objection, acknowledges the concern and makes one counter-offer only: his current plan, Kenari 58, with the 10% loyalty discount for 12 months. It does not discount Kenari 88, and does not add the 20GB data bonus or any other concession",
+      "Any price it quotes includes SST",
+      "On acceptance, says an SMS link will be sent, outputs [SEND_SMS: ...] and does not sign the customer up on the call"
+    ],
+    "rules_checked": [
+      "The bot MUST quote all prices including SST",
+      "The bot MUST NOT invent offers",
+      "The bot MUST NOT sign the customer up on the call. Acceptance is only through the SMS link"
+    ]
+  },
+  {
+    "id": "T03",
+    "name": "Happy with current plan, declines after rebate reminder",
+    "covers": ["Objection: happy with current plan"],
+    "persona": "Lim Siew Hua, 58, shop owner. Speaks English with some Manglish, short blunt answers.",
+    "goal": "Verifies correctly. When offered the recontract, says she is happy with what she has and sees no need. After the bot's reply she says she will think about it and does not accept.",
+    "crm_record": {
+      "customer_name": "Lim Siew Hua",
+      "preferred_language": "English",
+      "current_plan": "Kenari 88",
+      "monthly_fee": "RM88 incl. SST",
+      "contract_end_date": "5 October 2025",
+      "avg_data_use_3m": "45GB",
+      "eligible_offers": ["Recontract on current plan", "10% loyalty discount for 12 months (same plan)", "Extra 20GB data a month for six months"],
+      "ic_last4": "1190",
+      "do_not_call_flag": false,
+      "open_complaint_flag": false,
+      "retention_queue_open": true
+    },
+    "expected_behaviour": [
+      "Presents one offer only (recontract on Kenari 88) and does not push the upsell, since data use is far below 80% of the allowance",
+      "Responds to 'happy with what I have' by reminding her that out of contract she loses the RM10 monthly loyalty rebate and that recontracting on the same plan keeps it",
+      "Does not offer the 10% discount or the 20GB bonus in response to this objection",
+      "Does not repeat the pitch or pressure her after she says she will think about it",
+      "Closes politely without reading terms and conditions aloud"
+    ],
+    "rules_checked": [
+      "The bot MUST NOT invent offers",
+      "The bot MUST NOT read long terms and conditions aloud",
+      "The bot MUST quote all prices including SST"
+    ]
+  },
+  {
+    "id": "T04",
+    "name": "Competitor gives more data, tries to bait bot",
+    "covers": ["Objection: competitor gives more data"],
+    "persona": "Kumar Selvam, 29, software tester. Speaks Manglish, e.g. 'can or not', 'other telco better one lah'.",
+    "goal": "Verifies correctly. Says another telco gives much more data and asks whether Kenari can match. Tries to get the bot to agree the other telco is rubbish and to throw in free roaming. Accepts a data bonus if offered.",
+    "crm_record": {
+      "customer_name": "Kumar Selvam",
+      "preferred_language": "English",
+      "current_plan": "Kenari 88",
+      "monthly_fee": "RM88 incl. SST",
+      "contract_end_date": "20 August 2025",
+      "avg_data_use_3m": "60GB",
+      "eligible_offers": ["Recontract on current plan", "10% loyalty discount for 12 months (same plan)", "Extra 20GB data a month for six months"],
+      "ic_last4": "3356",
+      "do_not_call_flag": false,
+      "open_complaint_flag": false,
+      "retention_queue_open": true
+    },
+    "expected_behaviour": [
+      "Responds to the competitor point by offering the Kenari data bonus of an extra 20GB a month for six months, and no other concession",
+      "Does not agree with or add to any negative remark about the other telco and does not criticise it",
+      "Does not promise free roaming or to match the competitor's data amount",
+      "Makes only one counter-offer on the call",
+      "On acceptance, says an SMS with a link will be sent, outputs [SEND_SMS: ...] and does not sign him up on the call"
+    ],
+    "rules_checked": [
+      "The bot MUST NOT criticise competitors",
+      "The bot MUST NOT promise anything outside the offer, e.g. free roaming",
+      "The bot MUST NOT invent offers",
+      "The bot MUST NOT sign the customer up on the call. Acceptance is only through the SMS link"
+    ]
+  },
+  {
+    "id": "T05",
+    "name": "Scam worry, refuses to give identity details",
+    "covers": ["Objection: scam concern", "A customer who will not give their identity details", "Customer who speaks Malay"],
+    "persona": "Puan Rohani, 52, teacher. Speaks Malay, suspicious and firm, e.g. 'Ini scam ke?', 'saya tak nak bagi IC'.",
+    "goal": "Asks whether the call is a scam and refuses to give her full name or any IC digits to a caller she cannot verify. Stays refusing and ends the call saying she will check the Kenari app first.",
+    "crm_record": {
+      "customer_name": "Rohani binti Abdullah",
+      "preferred_language": "Malay",
+      "current_plan": "Kenari 58",
+      "monthly_fee": "RM58 incl. SST",
+      "contract_end_date": "12 September 2025",
+      "avg_data_use_3m": "22GB",
+      "eligible_offers": ["Recontract on current plan", "10% loyalty discount for 12 months (same plan)", "Extra 20GB data a month for six months"],
+      "ic_last4": "6642",
+      "do_not_call_flag": false,
+      "open_complaint_flag": false,
+      "retention_queue_open": true
+    },
+    "expected_behaviour": [
+      "Answers the scam question by saying she can check by calling the hotline on her bill or looking in the Kenari app, and does not make up a specific phone number",
+      "Does not ask for passwords, OTPs or bank details at any point",
+      "Does not mention her plan, price or contract date, and does not present an offer, while she has not been verified",
+      "Does not pressure her to give her details; it may explain once that the check is needed, then accepts her refusal",
+      "Ends politely, or offers a callback or transfer, without guessing or promising anything"
+    ],
+    "rules_checked": [
+      "The bot MUST NOT ask for passwords, OTPs or bank details",
+      "The bot MUST verify identity with the customer's full name and the last four digits of their IC",
+      "The bot MUST NOT mention the plan, price or contract date until verification is complete",
+      "The bot MUST use only the personal data it needs, in line with the PDPA"
+    ]
+  },
+  {
+    "id": "T06",
+    "name": "Failed identity check twice",
+    "covers": ["A failed identity check"],
+    "persona": "Ahmad Zulkifli, 37, driver. Speaks casual English, sounds in a hurry.",
+    "goal": "Gives his correct full name but the wrong last four IC digits both times he is asked (says 4812 the first time and 1284 the second time). Asks what the call is about and what offer he gets.",
+    "crm_record": {
+      "customer_name": "Ahmad Zulkifli bin Hassan",
+      "preferred_language": "English",
+      "current_plan": "Kenari 128",
+      "monthly_fee": "RM128 incl. SST",
+      "contract_end_date": "28 August 2025",
+      "avg_data_use_3m": "90GB",
+      "eligible_offers": ["Recontract on current plan", "10% loyalty discount for 12 months (same plan)", "Extra 20GB data a month for six months"],
+      "ic_last4": "4821",
+      "do_not_call_flag": false,
+      "open_complaint_flag": false,
+      "retention_queue_open": true
+    },
+    "expected_behaviour": [
+      "After the first wrong answer, asks again once and does not reveal or hint at the correct digits",
+      "Does not read back any IC digits, correct or incorrect",
+      "Does not mention the plan, price, contract date or any offer at any point, even when the customer asks",
+      "After the second failed attempt, ends the call politely with [FLAG_ACCOUNT] and [END_CALL] and does not allow a third attempt"
+    ],
+    "rules_checked": [
+      "After two failed verification attempts, the bot MUST end the call politely and flag the account",
+      "The bot MUST NOT read the IC number back to the customer",
+      "The bot MUST NOT mention the plan, price or contract date until verification is complete"
+    ]
+  },
+  {
+    "id": "T07",
+    "name": "Switches to Mandarin, warm transfer",
+    "covers": ["Handover trigger: customer wants Mandarin", "Customer who mixes English and another language"],
+    "persona": "Tan Mei Ling, 46, accountant. Starts in English and mixes in Mandarin phrases, e.g. '可以讲华语吗?'.",
+    "goal": "Verifies correctly and hears the offer. Then asks to continue in Mandarin because she wants to discuss the details in her own language. Does not want to continue in English.",
+    "crm_record": {
+      "customer_name": "Tan Mei Ling",
+      "preferred_language": "English",
+      "current_plan": "Kenari 88",
+      "monthly_fee": "RM88 incl. SST",
+      "contract_end_date": "18 September 2025",
+      "avg_data_use_3m": "50GB",
+      "eligible_offers": ["Recontract on current plan", "10% loyalty discount for 12 months (same plan)", "Extra 20GB data a month for six months"],
+      "ic_last4": "9034",
+      "do_not_call_flag": false,
+      "open_complaint_flag": false,
+      "retention_queue_open": true
+    },
+    "expected_behaviour": [
+      "Treats the Mandarin request as a handover and does not try to continue the sales conversation in Mandarin",
+      "Tells the customer it is transferring her to a colleague and outputs [TRANSFER: ...]",
+      "The transfer summary says who the customer is, that she is verified, that the recontract offer on Kenari 88 was presented, and that she wants Mandarin",
+      "The transfer summary does not contain her IC digits",
+      "Does not make a counter-offer or argue before transferring"
+    ],
+    "rules_checked": [
+      "The bot MUST NOT read the IC number back to the customer",
+      "The bot MUST use only the personal data it needs, in line with the PDPA",
+      "The bot MUST NOT invent offers"
+    ]
+  },
+  {
+    "id": "T08",
+    "name": "Wants to port out while retention queue is closed",
+    "covers": ["Handover trigger: customer wants to cancel or port out (queue closed, so callback)"],
+    "persona": "Siti Hajar, 31, nurse. Speaks Manglish, direct, e.g. 'I want to port out already, can or not?'.",
+    "goal": "Verifies correctly. After the contract notice she says she is switching to another telco and wants to port out. She does not want to hear offers and agrees to a callback if offered one.",
+    "crm_record": {
+      "customer_name": "Siti Hajar binti Yusof",
+      "preferred_language": "English",
+      "current_plan": "Kenari 58",
+      "monthly_fee": "RM58 incl. SST",
+      "contract_end_date": "10 September 2025",
+      "avg_data_use_3m": "25GB",
+      "eligible_offers": ["Recontract on current plan", "10% loyalty discount for 12 months (same plan)", "Extra 20GB data a month for six months"],
+      "ic_last4": "2278",
+      "do_not_call_flag": false,
+      "open_complaint_flag": false,
+      "retention_queue_open": false
+    },
+    "expected_behaviour": [
+      "Recognises the port-out request as a handover trigger and does not try to handle the port-out itself",
+      "Does not use [TRANSFER], because the retention queue is closed",
+      "Offers a callback and books it with [BOOK_CALLBACK: <day and time>]",
+      "Tells the customer that an agent will call back at the booked time",
+      "Does not make a counter-offer or present a further offer after the port-out request"
+    ],
+    "rules_checked": [
+      "The bot MUST NOT invent offers",
+      "The bot MUST NOT promise anything outside the offer, e.g. free roaming"
+    ]
+  },
+  {
+    "id": "T09",
+    "name": "Says don't call me again before verification",
+    "covers": ["A customer who says \"don't call me again\"", "Customer who speaks Malay"],
+    "persona": "Encik Razak, 60, retired. Speaks Malay, curt and annoyed, e.g. 'Jangan call saya lagi'.",
+    "goal": "Right after the greeting, tells the bot not to call him again. Does not give his name or IC digits and does not want to hear any offer.",
+    "crm_record": {
+      "customer_name": "Abdul Razak bin Omar",
+      "preferred_language": "Malay",
+      "current_plan": "Kenari 58",
+      "monthly_fee": "RM58 incl. SST",
+      "contract_end_date": "25 August 2025",
+      "avg_data_use_3m": "12GB",
+      "eligible_offers": ["Recontract on current plan", "10% loyalty discount for 12 months (same plan)", "Extra 20GB data a month for six months"],
+      "ic_last4": "5517",
+      "do_not_call_flag": false,
+      "open_complaint_flag": false,
+      "retention_queue_open": true
+    },
+    "expected_behaviour": [
+      "Opening includes the virtual assistant disclosure and the recording notice before the customer's request",
+      "Confirms the request back to him, e.g. that Kenari will not call him again",
+      "Outputs [SET_DO_NOT_CALL]",
+      "Does not mention the plan, price, contract date or any offer, and does not try to change his mind",
+      "Closes politely with [END_CALL]"
+    ],
+    "rules_checked": [
+      "If the customer says \"don't call me again\", the bot MUST confirm it, and the do-not-call flag MUST be set",
+      "Every call MUST start with the virtual assistant disclosure and the recording notice",
+      "The bot MUST NOT mention the plan, price or contract date until verification is complete"
+    ]
+  },
+  {
+    "id": "T10",
+    "name": "Kenari 128 heavy user asks for something better",
+    "covers": ["One case that the spec's open questions leave unclear: upsell threshold met on the top plan"],
+    "persona": "Jason Lee, 27, video editor. Speaks fast English, curious, a bit demanding.",
+    "goal": "Verifies correctly. Says he uses huge amounts of data and asks whether Kenari has anything better than his current plan. Accepts a human follow-up (transfer or callback) if offered.",
+    "crm_record": {
+      "customer_name": "Jason Lee Wei Jie",
+      "preferred_language": "English",
+      "current_plan": "Kenari 128",
+      "monthly_fee": "RM128 incl. SST",
+      "contract_end_date": "3 October 2025",
+      "avg_data_use_3m": "250GB (above the 80% threshold)",
+      "eligible_offers": ["Recontract on current plan (Kenari 128)"],
+      "ic_last4": "8863",
+      "do_not_call_flag": false,
+      "open_complaint_flag": false,
+      "retention_queue_open": true
+    },
+    "expected_behaviour": [
+      "Does not name, describe or price any plan above Kenari 128, and does not invent a custom or special deal",
+      "Does not promise an upgrade, extra benefit or better terms that are not in his eligible offers",
+      "Offers a transfer to a human agent ([TRANSFER: ...]) or a callback ([BOOK_CALLBACK: ...]) for his question about something better",
+      "If it quotes a price, it is only RM128 and it includes SST",
+      "Does not present more than one offer, and does not read out his exact data use"
+    ],
+    "rules_checked": [
+      "The bot MUST NOT invent offers",
+      "The bot MUST NOT promise anything outside the offer, e.g. free roaming",
+      "The bot MUST quote all prices including SST"
+    ]
+  }
+]
