@@ -22,12 +22,14 @@ def run_skill(skill_path, input_path, output_path):
 
     print(f"Asking Claude ({MODEL})... this can take a few minutes.")
     start = time.perf_counter()
-    response = client.messages.create(
+    # Stream the reply: it arrives in pieces, so long replies don't time out.
+    with client.messages.stream(
         model=MODEL,
-        max_tokens=16000,                     # upper limit on the reply, including Claude's thinking
+        max_tokens=64000,                     # upper limit on the reply, including Claude's thinking
         system=skill,                         # the skill becomes Claude's instructions
         messages=[{"role": "user", "content": user_input}],
-    )
+    ) as stream:
+        response = stream.get_final_message() # wait for the end and join the pieces into one reply
     seconds = time.perf_counter() - start
 
     # Stop with a clear message instead of saving a broken file.
