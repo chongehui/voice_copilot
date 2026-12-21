@@ -1,6 +1,6 @@
 # voice_copilot – deliverables tracker
 
-Tick a box by changing `[ ]` to `[x]`. Commit after each step.
+Tick a box by changing `[ ]` to `[x]`. Commit after each step. Each finished step ends with a talking point.
 
 ## Step 0 – Setup
 - [x] VS Code, Git and GitHub account checked
@@ -13,19 +13,30 @@ Tick a box by changing `[ ]` to `[x]`. Commit after each step.
 - [x] `.env` gitignored and `.env.example` added
 - [x] First commit pushed
 
+> **Talking point:** "Secrets never reached GitHub. `.env` was gitignored before the first commit and `.env.example` documents what to configure. I pinned Python per project with a virtual environment – the hygiene you'd expect when building bots on bank and telco customer data."
+
 ## Step 1 – Discovery transcript
 - [x] `data/discovery_call.md` (Malaysian telco, recontracting/upsell)
+
+> **Talking point:** "I started where every bot build starts: a discovery call. I deliberately planted the hard cases – scam fears, Manglish, vulnerable customers and handover triggers – because a spec is only as good as discovery and those are what break bots in production."
 
 ## Step 2 – Skill 1: transcript → bot spec
 - [x] `skills/transcript-to-spec/SKILL.md`
 - [x] `src/run_skill.py`
 - [x] `outputs/bot_spec.md` generated
 
+> **Talking point:** "The first skill turns a 45-minute discovery call into a spec the client can sign off, in about two minutes. Every rule names who said it, and the skill is told never to invent offers, so anything unclear becomes an open question instead of a guess. That matters because an invented offer on a live telco call is a compliance incident, not a typo."
+
 ## Step 3 – Skill 2: spec → system prompt + tests
 - [x] `skills/spec-to-prompt/SKILL.md`
 - [x] `outputs/system_prompt.md`
 - [x] `skills/spec-to-tests/SKILL.md`
 - [x] `outputs/test_cases.json` (10 scenarios)
+
+> **Talking points:**
+> - "The spec goes through two separate skills. One writes the bot's prompt and the other writes the tests, and the test writer never sees the prompt. It's the same reason QA writes tests from requirements rather than from the developer's code."
+> - "When I reviewed the first prompt, I found my skill had leaked its own instructions into it. I fixed the skill rather than hand-editing the prompt, so the pipeline stays repeatable."
+> - "The copilot drafted 10 test scenarios in two minutes. I signed them off as a QA lead would: I tightened one test using what the client actually said on the call, and removed one rule the test had made up. The copilot does the drafting, and a person stays responsible for the acceptance criteria."
 
 ## Step 4 – Simulator
 - [ ] `src/simulate.py`
