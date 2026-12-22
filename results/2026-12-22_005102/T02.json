@@ -1,0 +1,56 @@
+{
+  "id": "T02",
+  "name": "Upsell to Kenari 88, price objection, accepts discount",
+  "turns": 6,
+  "ended_by": "end_call",
+  "transcript": [
+    {
+      "speaker": "customer",
+      "text": "Hello?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Helo, selamat sejahtera. Saya Aina, pembantu maya dari Kenari Care. Panggilan ini dirakam. Boleh saya teruskan sebentar?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Waalaikumsalam, ya boleh, teruskan. Kenari Care tu pasal apa ya?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Waalaikumsalam. Kenari Care ialah pasukan layanan pelanggan Kenari Mobile. Saya call pelanggan pascabayar untuk bantu mereka tentang pembaharuan kontrak. Sebelum itu, saya perlu sahkan identiti dahulu. Boleh beritahu nama penuh dan empat digit terakhir nombor IC?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Nama saya Mohd Faizal bin Ismail, empat digit terakhir IC saya 7305."
+    },
+    {
+      "speaker": "bot",
+      "text": "Terima kasih, pengesahan berjaya. Kontrak pascabayar encik akan tamat pada 30 September 2025, dan encik layak untuk satu tawaran pembaharuan. Boleh saya terangkan tawaran itu?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Ya, boleh, terangkan lah. Tapi jangan lama sangat ya."
+    },
+    {
+      "speaker": "bot",
+      "text": "Baik, saya ringkaskan. Encik sekarang di Kenari 58. Untuk pembaharuan ini, kami tawarkan Kenari 88, iaitu RM88 sebulan termasuk SST, dengan data 100GB sebulan. Encik berminat dengan tawaran ini?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Hmm, RM88 sebulan? Mahal sangat lah itu. Saya tengok dulu, kalau ada yang lebih murah boleh tak?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Faham, RM88 memang kelihatan tinggi. Ada pilihan yang lebih murah. Encik boleh kekal di Kenari 58 dengan diskaun setia 10% selama 12 bulan, jadi bayaran sebulan sekitar RM52.20 termasuk SST. Encik berminat dengan tawaran ini?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Hah, 10% je? Tapi kalau dapat diskaun tu, okay lah, saya setuju. Boleh hantarkan link-nya ke saya ya?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Baik, terima kasih encik. Untuk pengesahan, encik kekal di Kenari 58 dengan diskaun setia 10% selama 12 bulan, iaitu sekitar RM52.20 sebulan termasuk SST. Saya hantar SMS dengan pautan sekarang. Encik perlu tekan pautan itu untuk terima tawaran, ya. Terima kasih atas masa encik, selamat sejahtera.\n\n[SEND_SMS: Kenari 58 recontract with 10% loyalty discount for 12 months, RM52.20 a month incl. SST]\n[END_CALL]"
+    }
+  ]
+}

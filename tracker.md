@@ -39,8 +39,12 @@ Tick a box by changing `[ ]` to `[x]`. Commit after each step. Each finished ste
 > - "The copilot drafted 10 test scenarios in two minutes. I signed them off as a QA lead would: I tightened one test using what the client actually said on the call, and removed one rule the test had made up. The copilot does the drafting, and a person stays responsible for the acceptance criteria."
 
 ## Step 4 – Simulator
-- [ ] `src/simulate.py`
-- [ ] Transcripts saved for all 10 scenarios
+- [x] `src/simulate.py`
+- [x] Transcripts saved for all 10 scenarios
+
+> **Talking points:**
+> - "The simulator puts two AIs on a call. One plays the bot and a cheaper model plays the customer, with a persona and a goal from the test. Neither sees the expected behaviour, so the bot can't copy the answers and the customer can't steer it towards a pass."
+> - "Before scoring anything, I read the first run and found three calls where the simulated customer went off script, so the test was at fault, not the bot. I fixed the simulator and clarified one test's goal, because scoring the bot on broken tests would send the self-healing loop after problems that don't exist."
 
 ## Step 5 – Evaluator
 - [ ] `src/evaluate.py` (LLM-as-judge)

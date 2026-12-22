@@ -1,0 +1,48 @@
+{
+  "id": "T07",
+  "name": "Switches to Mandarin, warm transfer",
+  "turns": 5,
+  "ended_by": "transfer",
+  "transcript": [
+    {
+      "speaker": "customer",
+      "text": "Hello?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Hello, this is Aina, a virtual assistant from Kenari Care. This call is being recorded. I'm calling to help with your Kenari mobile account. Before I go on, may I have your full name, please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, hi. It's Tan Mei Ling."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thank you. Could you also tell me the last four digits of your IC, please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "9034."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thank you, you're verified. Your contract ends on 18 September 2025, and you're eligible for a recontract offer. Would you like to hear it?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, please go ahead. Speak in English for now."
+    },
+    {
+      "speaker": "bot",
+      "text": "Sure. You can recontract on your current plan, Kenari 88. It's RM88 a month including SST, with 100GB of data. Would you like to go ahead with that?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, RM88 a month, 100GB. Thank you. Can I continue in Mandarin now? 可以讲华语吗? I want to discuss the details in my own language."
+    },
+    {
+      "speaker": "bot",
+      "text": "Of course. I can only help in English and Malay, so I'll transfer you to a colleague who can continue in Mandarin. Please hold for a moment.\n\n[TRANSFER: Customer Tan Mei Ling, verified with full name and last four IC digits. Contract on Kenari 88 ends 18 September 2025. Offered recontract on the current plan, Kenari 88 at RM88 a month including SST with 100GB, and the customer sounded receptive. No SMS sent and nothing signed. Handing over because the customer wants to continue in Mandarin.]"
+    }
+  ]
+}

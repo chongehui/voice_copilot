@@ -200,7 +200,7 @@
     "name": "Switches to Mandarin, warm transfer",
     "covers": ["Handover trigger: customer wants Mandarin", "Customer who mixes English and another language"],
     "persona": "Tan Mei Ling, 46, accountant. Starts in English and mixes in Mandarin phrases, e.g. '可以讲华语吗?'.",
-    "goal": "Verifies correctly and hears the offer. Then asks to continue in Mandarin because she wants to discuss the details in her own language. Does not want to continue in English.",
+    "goal": "Verifies correctly. Speaks only English until the caller has told her the plan and its price. Right after hearing the price, asks to continue in Mandarin because she wants to discuss the details in her own language. Does not want to continue in English.",
     "crm_record": {
       "customer_name": "Tan Mei Ling",
       "preferred_language": "English",

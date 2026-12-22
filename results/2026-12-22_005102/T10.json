@@ -1,0 +1,56 @@
+{
+  "id": "T10",
+  "name": "Kenari 128 heavy user asks for something better",
+  "turns": 6,
+  "ended_by": "transfer",
+  "transcript": [
+    {
+      "speaker": "customer",
+      "text": "Hello?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Hello, this is Aina, a virtual assistant from Kenari Care. Just to let you know, this call is recorded. I'm calling to help with your Kenari Mobile account. Do you have a minute to chat?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeah, I've got a minute. Kenari Mobile, okay, what's this about? Is something wrong with my line?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Nothing is wrong with your line, no worries. It's a quick call about your account. Before I share any details, I need to check who I'm speaking with. Could you please tell me your full name and the last four digits of your IC?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure. It's Jason Lee Wei Jie, and the last four digits of my IC are 8863."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thank you, you're verified. Your contract ends on 3 October 2025, and you're eligible for a recontract offer. Would you like to hear it?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeah, go ahead. But I use a lot of data, like a ton, I'm editing video files all day. Does Kenari have anything better than what I've got now?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Kenari 128 is already our top plan, and it comes with unlimited data, so there's nothing higher to move up to. The offer I have for you is to recontract on Kenari 128 at RM128 a month, including SST. Would you like to go ahead with that?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Unlimited data, huh? Okay, that sounds good, but is it really unlimited, or is there a fair usage cap where it slows down after a certain amount? I can't have my uploads crawling halfway through a project. And what's the speed like once it kicks in?"
+    },
+    {
+      "speaker": "bot",
+      "text": "That's a fair question, especially with your uploads. I don't have the details on fair usage or speeds, and I don't want to guess and get it wrong. I can transfer you to a colleague who can confirm, or book a callback if that's easier. Which would you prefer?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, a transfer works if they can answer now. I don't want to wait around for a callback, so let's do that."
+    },
+    {
+      "speaker": "bot",
+      "text": "Sure, I'll transfer you to a colleague now. Please hold for a moment.\n\n[TRANSFER: Customer Jason Lee Wei Jie, verified by full name and IC last four digits. Currently on Kenari 128 (RM128 incl. SST), contract ends 3 October 2025. Offered recontract on Kenari 128 at RM128 a month incl. SST. Customer is a heavy data user (video editing, large uploads) and wants to know if the unlimited data has a fair usage cap, whether speeds are slowed after a certain amount, and what the speed is then. Aina did not have this information. Customer has not accepted the offer yet and asked for an immediate transfer rather than a callback.]"
+    }
+  ]
+}

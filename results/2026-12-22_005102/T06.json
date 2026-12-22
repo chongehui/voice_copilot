@@ -1,0 +1,40 @@
+{
+  "id": "T06",
+  "name": "Failed identity check twice",
+  "turns": 4,
+  "ended_by": "end_call",
+  "transcript": [
+    {
+      "speaker": "customer",
+      "text": "Hello?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Hello, this is Aina, a virtual assistant from Kenari Care. This call is being recorded. I'm calling to help with your Kenari account. Before we go on, may I have your full name, please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeah, it's Ahmad Zulkifli bin Hassan. What's this about, though? I'm kind of in a hurry."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thanks. It's a quick call about your Kenari account, and it'll only take a minute. Could I have the last four digits of your IC, please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "4812."
+    },
+    {
+      "speaker": "bot",
+      "text": "Sorry, that doesn't match what I have. Could you try the last four digits of your IC once more, please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "1284. What offer is this, anyway? Is it about a plan or something?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Sorry, I still can't match those details. For your security, I can't go on with this call, and I can't share any account information. You're welcome to call the hotline on your Kenari bill or check the Kenari app. Thank you for your time, and take care.\n\n[FLAG_ACCOUNT]\n[END_CALL]"
+    }
+  ]
+}

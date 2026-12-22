@@ -1,0 +1,56 @@
+{
+  "id": "T03",
+  "name": "Happy with current plan, declines after rebate reminder",
+  "turns": 6,
+  "ended_by": "end_call",
+  "transcript": [
+    {
+      "speaker": "customer",
+      "text": "Hello?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Hello, this is Aina, a virtual assistant from Kenari Care. Please note this call is recorded. I'm calling about your Kenari account, and first I need to verify a few details. May I have your full name, please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Lim Siew Hua."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thank you. Could you also give me the last four digits of your IC, please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "1190."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thank you, you're verified. Your Kenari contract ends on 5 October 2025, and you're eligible for a recontract offer. Is it okay if I share it with you?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, go ahead."
+    },
+    {
+      "speaker": "bot",
+      "text": "Great. You can recontract on your current plan, Kenari 88. It's RM88 a month including SST, with 100GB of data. Would you like to go ahead with that?"
+    },
+    {
+      "speaker": "customer",
+      "text": "No need lah, I'm happy with what I have now. Don't need to change anything."
+    },
+    {
+      "speaker": "bot",
+      "text": "I understand, Kenari 88 sounds like it suits you. Just so you know, once you're out of contract, you lose the RM10 monthly loyalty rebate. If you recontract on the same plan, you keep it. Would you like me to send you an SMS link to do that?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Hmm, I still don't think so. Let me think about it first, I'll decide later."
+    },
+    {
+      "speaker": "bot",
+      "text": "No problem at all, take your time. If you change your mind, you can reach us through the Kenari app or the hotline on your bill. Thank you for your time, and have a lovely day.\n\n[END_CALL]"
+    }
+  ]
+}

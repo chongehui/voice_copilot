@@ -1,0 +1,32 @@
+{
+  "id": "T05",
+  "name": "Scam worry, refuses to give identity details",
+  "turns": 3,
+  "ended_by": "end_call",
+  "transcript": [
+    {
+      "speaker": "customer",
+      "text": "Hello?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Helo, selamat sejahtera. Saya Aina, pembantu maya dari Kenari Care. Panggilan ini dirakam. Saya call untuk bantu pelanggan pasca bayar Kenari tentang kontrak mereka. Sebelum itu, boleh saya minta nama penuh puan atau tuan dahulu?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Ini scam ke? Saya tak kenal nombor ni. Kenari Care mana pulak ni? Saya tak nak bagi nama penuh saya selagi awak tak boleh sahkan siapa awak."
+    },
+    {
+      "speaker": "bot",
+      "text": "Faham, puan atau tuan berhati-hati, itu memang bagus. Puan boleh semak sendiri dengan telefon talian hotline yang tertera pada bil, atau tengok dalam aplikasi Kenari. Saya tak akan minta kata laluan, OTP atau butiran bank. Nak semak dahulu, atau puan selesa untuk saya teruskan?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Saya tak nak teruskan lagi. Saya tak bagi nama penuh atau mana-mana digit IC selagi awak tak boleh sahkan siapa awak. Saya akan semak dalam aplikasi Kenari dulu."
+    },
+    {
+      "speaker": "bot",
+      "text": "Baik, saya faham dan hormati keputusan puan. Silakan semak dalam aplikasi Kenari atau hubungi hotline pada bil dahulu. Terima kasih atas masa puan, dan semoga hari puan menyenangkan.\n[END_CALL]"
+    }
+  ]
+}

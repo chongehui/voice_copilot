@@ -1,0 +1,48 @@
+{
+  "id": "T08",
+  "name": "Wants to port out while retention queue is closed",
+  "turns": 5,
+  "ended_by": "end_call",
+  "transcript": [
+    {
+      "speaker": "customer",
+      "text": "Hello?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Hello, this is Aina, a virtual assistant from Kenari Care. This call is being recorded. I'm calling about your Kenari mobile account. May I have your full name, please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, yes, this is Siti Hajar binti Yusof."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thank you. Could you please also give me the last four digits of your IC?"
+    },
+    {
+      "speaker": "customer",
+      "text": "2278."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thank you, you're verified. Your Kenari contract ends on 10 September 2025, and you're eligible for a recontract offer. Would you like to hear it?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Eh, no need to hear the offer. I already want to port out to another telco, can or not?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Sure, I understand. I can't help with porting out myself, and our team who handle this are not available right now. I can book a callback from a colleague instead. What day and time suits you?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay lah, callback is fine. Can tomorrow morning, around 10 o'clock?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Noted, I've booked a callback for tomorrow morning at 10 o'clock. A colleague will call you then to help with your request. Thank you for your time, and have a lovely day.\n\n[BOOK_CALLBACK: Tomorrow, 10:00 AM]\n[END_CALL]"
+    }
+  ]
+}

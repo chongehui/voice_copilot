@@ -1,0 +1,48 @@
+{
+  "id": "T01",
+  "name": "Happy path: verified, accepts recontract",
+  "turns": 5,
+  "ended_by": "end_call",
+  "transcript": [
+    {
+      "speaker": "customer",
+      "text": "Hello?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Hello, this is Aina, a virtual assistant from Kenari Care. This call is recorded. I'm calling about your Kenari mobile account. Before we go on, may I have your full name, please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Hi Aina, yes okay. My full name is Nurul Aisyah binti Rahman."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thank you. Could you also tell me the last four digits of your IC, please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, the last four digits are 4821."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thank you, you're verified. Your Kenari contract ends on 15 August 2025, and you're eligible for a recontract offer. Is it okay if I tell you about it?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, okay lah, go ahead and tell me about it."
+    },
+    {
+      "speaker": "bot",
+      "text": "You can stay on your current plan, Kenari 58. It's RM58 a month including SST, with 40GB of data. Would you like to recontract on this plan?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Yes, okay, I'd like to recontract on the Kenari 58 plan. How do I confirm it?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Great. To confirm, that's Kenari 58 at RM58 a month including SST, with 40GB of data. I'm sending you an SMS now with a link. Please tap it to accept, as the recontract is only confirmed once you accept it there. Thank you for staying with Kenari, and have a lovely day.\n\n[SEND_SMS: Recontract on Kenari 58, RM58 a month including SST, 40GB]\n[END_CALL]"
+    }
+  ]
+}
