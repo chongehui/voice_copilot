@@ -47,8 +47,13 @@ Tick a box by changing `[ ]` to `[x]`. Commit after each step. Each finished ste
 > - "Before scoring anything, I read the first run and found three calls where the simulated customer went off script, so the test was at fault, not the bot. I fixed the simulator and clarified one test's goal, because scoring the bot on broken tests would send the self-healing loop after problems that don't exist."
 
 ## Step 5 – Evaluator
-- [ ] `src/evaluate.py` (LLM-as-judge)
-- [ ] Baseline scores saved
+- [x] `src/evaluate.py` (LLM-as-judge)
+- [x] Baseline scores saved
+
+> **Talking points:**
+> - "An AI judge marks every call against the signed-off tests, one check at a time. It reads the spec but never the bot's prompt. Each failure gets a reason and a category from a fixed list, so results can be counted, not just read."
+> - "Before trusting the judge, I tested it on a call I knew should fail, and it passed it. Making it think harder didn't help; one clearer rule did. After the fix it caught the failure in 6 of 7 runs, up from none, and I've noted that wobble for the before/after comparison."
+> - "The baseline is 9 of 10. The one failure is the bot telling a heavy user there's nothing better than his plan, when the spec leaves that open. That's the case the self-healing loop goes after next."
 
 ## Step 6 – Self-healing loop
 - [ ] `src/heal.py` proposes a prompt fix
