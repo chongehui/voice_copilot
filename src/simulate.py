@@ -3,6 +3,7 @@
 Usage:
     python src/simulate.py          run all scenarios
     python src/simulate.py T01      run one scenario
+    python src/simulate.py T10 2    run one scenario twice (saved as T10_1.json and T10_2.json)
 """
 import json
 import sys
@@ -126,18 +127,24 @@ def main():
         if not scenarios:
             sys.exit(f"No scenario called {sys.argv[1]} in outputs/test_cases.json.")
 
+    # If a number was typed after the id, run the scenario that many times. Otherwise once.
+    repeats = int(sys.argv[2]) if len(sys.argv) > 2 else 1
+
     # Each run gets its own folder, named by date and time, so runs can be compared later.
     run_folder = Path("results") / datetime.now().strftime("%Y-%m-%d_%H%M%S")
     run_folder.mkdir(parents=True)
 
-    print(f"Simulating {len(scenarios)} call(s)...")
+    print(f"Simulating {len(scenarios) * repeats} call(s)...")
     # Most of a call is spent waiting for Claude, so several can run at the same time.
     # The pool starts the calls and hands the results back in scenario order.
     with ThreadPoolExecutor(max_workers=CALLS_AT_ONCE) as pool:
-        for call in pool.map(lambda s: simulate_call(s, bot_prompt), scenarios):
-            out = run_folder / f"{call['id']}.json"
-            out.write_text(json.dumps(call, indent=2, ensure_ascii=False))  # keep Mandarin readable
-            print(f"{call['id']} {call['name']}: {call['turns']} turns, ended by {call['ended_by']}")
+        for n in range(1, repeats + 1):   # one round per repeat (just one round if no number was typed)
+            for call in pool.map(lambda s: simulate_call(s, bot_prompt), scenarios):
+                # Repeats get a number so they don't overwrite each other: T10_1.json, T10_2.json.
+                name = call["id"] if repeats == 1 else f"{call['id']}_{n}"
+                out = run_folder / f"{name}.json"
+                out.write_text(json.dumps(call, indent=2, ensure_ascii=False))  # keep Mandarin readable
+                print(f"{name} {call['name']}: {call['turns']} turns, ended by {call['ended_by']}")
 
     print(f"Saved to {run_folder}")
 
