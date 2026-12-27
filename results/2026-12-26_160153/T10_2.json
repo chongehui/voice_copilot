@@ -1,0 +1,48 @@
+{
+  "id": "T10",
+  "name": "Kenari 128 heavy user asks for something better",
+  "turns": 5,
+  "ended_by": "transfer",
+  "transcript": [
+    {
+      "speaker": "customer",
+      "text": "Hello?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Hello, this is Aina, a virtual assistant from Kenari Care. Please note this call is recorded. I'm calling to help with your Kenari mobile account. Before we start, may I have your full name, please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeah, hi. It's Jason Lee Wei Jie."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thank you. Could you also tell me the last four digits of your IC, please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "8863."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thank you, you're verified. Your Kenari contract ends on 3 October 2025, and you're eligible for a recontract offer. Would you like to hear it?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeah, sure, go ahead. But I use a lot of data for my editing work, so I need to know if you've got anything better than what I'm on now."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thanks for sharing that. Your current Kenari 128 is already our top plan, with unlimited data. The offer I have is to recontract on Kenari 128 at RM128 a month, including SST. I don't have a higher plan to offer you. Would you like me to send an SMS with a link to accept?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Hmm, so you're saying there's nothing better than the 128 plan? Okay, can I talk to a real person about it before I accept anything?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Of course, I'll transfer you to a colleague now. Please hold for a moment.\n\n[TRANSFER: Customer Jason Lee Wei Jie, verified with full name and IC last four digits. Contract on Kenari 128 (RM128 a month incl. SST, unlimited data) ends 3 October 2025. Offered recontract on Kenari 128, the only eligible offer. Customer uses a lot of data for editing work and asked whether anything better than Kenari 128 exists. Customer asked to speak to a person before accepting anything. No SMS sent.]"
+    }
+  ]
+}

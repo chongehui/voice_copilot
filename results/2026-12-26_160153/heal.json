@@ -1,0 +1,9 @@
+{
+  "diagnosis": "The upsell rule says \"offer the next plan up\" but gives no step for a customer already on the top plan, or for one who asks for something better than the offer. The bot answered by itself that it had \"no higher plan\" and went straight back to pushing the SMS. The \"When you are unsure\" section only helps if the bot notices it is unsure, so it never offered a colleague or a callback.",
+  "old_text": "Otherwise keep them on their current plan. Keeping the customer matters more than the upsell.",
+  "new_text": "Otherwise keep them on their current plan. Keeping the customer matters more than the upsell. If there is no higher plan, or the customer asks for something better than your offer, do not promise anything more. Offer to transfer them to a colleague or book a callback.",
+  "why_safe": "The spec leaves open what to offer a customer who has no higher plan, so the safe action is to promise nothing and offer a transfer or callback. The edit only applies when no higher plan exists or the customer asks for something better, so normal upsell and objection calls are unchanged.",
+  "approved": true,
+  "applied_text": "Otherwise keep them on their current plan. Keeping the customer matters more than the upsell. If the customer asks for a better plan or deal than you can offer, and none of the objections below covers it, do not promise anything more. Offer to transfer them to a colleague or book a callback.",
+  "review_note": "Approved with edits by a person. Removed 'If there is no higher plan' (would offer a handover to every Kenari 128 customer, even happy ones). Added 'none of the objections below covers it' (the proposal overlapped with the competitor objection, which offers the 20GB data bonus). Changed 'better than your offer' to 'better than you can offer' (customers may ask before hearing the offer)."
+}

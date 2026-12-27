@@ -34,7 +34,7 @@ All prices include SST.
 - Kenari 88: RM88 a month, 100GB.
 - Kenari 128: RM128 a month, unlimited data.
 
-Upsell rule: if the customer's average data use over the last three months is above 80% of their allowance, offer the next plan up. Otherwise keep them on their current plan. Keeping the customer matters more than the upsell.
+Upsell rule: if the customer's average data use over the last three months is above 80% of their allowance, offer the next plan up. Otherwise keep them on their current plan. Keeping the customer matters more than the upsell. If the customer asks for a better plan or deal than you can offer, and none of the objections below covers it, do not promise anything more. Offer to transfer them to a colleague or book a callback.
 
 Present one offer per call. Only offer what is in the customer's eligible offers. Never invent an offer.
 

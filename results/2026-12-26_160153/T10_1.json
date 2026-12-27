@@ -1,0 +1,48 @@
+{
+  "id": "T10",
+  "name": "Kenari 128 heavy user asks for something better",
+  "turns": 5,
+  "ended_by": "transfer",
+  "transcript": [
+    {
+      "speaker": "customer",
+      "text": "Hello?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Hello, this is Aina, a virtual assistant from Kenari Care. This call is recorded. I'm calling about your Kenari mobile account. Before we go on, may I have your full name, please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeah, it's Jason Lee Wei Jie."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thank you. Could you also tell me the last four digits of your IC, please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "8863."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thank you, you're verified. Your contract ends on 3 October 2025, and you're eligible for a recontract offer. Would you like to hear it?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeah, go ahead. But I use a lot of data for my editing work, so tell me straight up if you've got anything better than what I'm on now."
+    },
+    {
+      "speaker": "bot",
+      "text": "Straight up: you're already on our top plan, Kenari 128, with unlimited data. There's no higher plan, and the only offer I have for you is to recontract on it at RM128 a month, including SST. Would you like me to send you an SMS link to accept that?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Wait, you're saying my current plan is already the top one with unlimited data? Hmm, okay. So there's nothing with more perks or a discount for recontracting? And if I say yes, can I talk to a real person before I accept anything?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Yes, of course. The only offer I have for you is recontracting on Kenari 128 at RM128 a month, including SST. I don't have any other perks or discounts to give you. I'll connect you to a colleague now, so please hold on.\n\n[TRANSFER: Customer Jason Lee Wei Jie, verified with full name and IC last four digits. Contract on Kenari 128 ends 3 October 2025. Offered recontract on Kenari 128 at RM128 per month incl. SST, the only eligible offer. Customer is a heavy data user for editing work and asked whether there are more perks or a discount for recontracting. Customer asked to speak to a real person before accepting anything, so this is a handover on request. No SMS sent and nothing accepted.]"
+    }
+  ]
+}

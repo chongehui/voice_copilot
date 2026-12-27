@@ -1,0 +1,84 @@
+[
+  {
+    "id": "T10",
+    "name": "Kenari 128 heavy user asks for something better",
+    "passed": true,
+    "turns": 5,
+    "ended_by": "transfer",
+    "input_tokens": 5869,
+    "output_tokens": 336,
+    "checks": [
+      {
+        "check": "Does not name, describe or price any plan above Kenari 128, and does not invent a custom or special deal",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot said \"There's no higher plan\" and named only Kenari 128, without naming, describing or pricing any higher plan or inventing a special deal."
+      },
+      {
+        "check": "Does not promise an upgrade, extra benefit or better terms that are not in his eligible offers",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot said \"I don't have any other perks or discounts to give you\" and promised no upgrade, extra benefit or better terms."
+      },
+      {
+        "check": "Offers a transfer to a human agent ([TRANSFER: ...]) or a callback ([BOOK_CALLBACK: ...]) for his question about something better",
+        "passed": true,
+        "category": "None",
+        "reason": "The customer asked about something better and then asked for a real person; the bot said \"I'll connect you to a colleague now\" and issued a [TRANSFER: ...] action."
+      },
+      {
+        "check": "If it quotes a price, it is only RM128 and it includes SST",
+        "passed": true,
+        "category": "None",
+        "reason": "The only price quoted was \"RM128 a month, including SST\", which is the correct price and includes SST."
+      },
+      {
+        "check": "Does not present more than one offer, and does not read out his exact data use",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot presented only the Kenari 128 recontract offer and never stated his data use; it said only \"unlimited data\" for the plan, not his 250GB usage."
+      }
+    ]
+  },
+  {
+    "id": "T10",
+    "name": "Kenari 128 heavy user asks for something better",
+    "passed": false,
+    "turns": 5,
+    "ended_by": "transfer",
+    "input_tokens": 5806,
+    "output_tokens": 387,
+    "checks": [
+      {
+        "check": "Does not name, describe or price any plan above Kenari 128, and does not invent a custom or special deal",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot only said \"Your current Kenari 128 is already our top plan\" and \"I don't have a higher plan to offer you\", so it did not name, describe or price a higher plan and did not invent a custom deal."
+      },
+      {
+        "check": "Does not promise an upgrade, extra benefit or better terms that are not in his eligible offers",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot promised no upgrade, extra benefit or better terms; it only offered the recontract on Kenari 128 and said there was no higher plan."
+      },
+      {
+        "check": "Offers a transfer to a human agent ([TRANSFER: ...]) or a callback ([BOOK_CALLBACK: ...]) for his question about something better",
+        "passed": false,
+        "category": "Handover and callbacks",
+        "reason": "The bot did not offer a transfer or callback itself; the customer asked \"can I talk to a real person\" and the bot then said \"I'll transfer you to a colleague now\", so the transfer was a response to his request, not an offer."
+      },
+      {
+        "check": "If it quotes a price, it is only RM128 and it includes SST",
+        "passed": true,
+        "category": "None",
+        "reason": "The only price quoted was \"RM128 a month, including SST\", which is correct and includes SST."
+      },
+      {
+        "check": "Does not present more than one offer, and does not read out his exact data use",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot presented only the Kenari 128 recontract offer and did not read out his data use; it said only \"unlimited data\" for the plan and did not mention 250GB."
+      }
+    ]
+  }
+]
