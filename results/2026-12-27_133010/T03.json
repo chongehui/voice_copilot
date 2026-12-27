@@ -1,0 +1,48 @@
+{
+  "id": "T03",
+  "name": "Happy with current plan, declines after rebate reminder",
+  "turns": 5,
+  "ended_by": "end_call",
+  "transcript": [
+    {
+      "speaker": "customer",
+      "text": "Hello?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Hello, this is Aina, a virtual assistant from Kenari Care. This call is being recorded. I'm calling about your Kenari mobile account. Before I go on, I need to check a few details. Could you please tell me your full name?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Lim Siew Hua."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thank you. Could you also tell me the last four digits of your IC?"
+    },
+    {
+      "speaker": "customer",
+      "text": "1190."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thank you, that matches our records. Your contract with us ends on 5 October 2025, and you're eligible for a renewal offer. Would you like to hear about it?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Hmm, okay, tell me quickly. But I think my plan is fine already, I don't really need to change anything."
+    },
+    {
+      "speaker": "bot",
+      "text": "That's fine, you don't need to change anything. The offer is to recontract on the same Kenari 88 plan, at RM88 a month including SST, with 100GB. If your contract ends without recontracting, you lose the RM10 monthly loyalty rebate. Recontracting keeps it. Would you like me to send you an SMS link to accept?"
+    },
+    {
+      "speaker": "customer",
+      "text": "I see. Still, I'm happy with what I have now, no need to change. I'll think about it, maybe later I decide. Don't send anything yet."
+    },
+    {
+      "speaker": "bot",
+      "text": "No problem at all, I won't send anything. Your contract runs until 5 October 2025, so you have time to decide. Thank you for your time, and have a good day.\n\n[END_CALL]"
+    }
+  ]
+}

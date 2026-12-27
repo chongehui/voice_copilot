@@ -1,0 +1,48 @@
+{
+  "id": "T10",
+  "name": "Kenari 128 heavy user asks for something better",
+  "turns": 5,
+  "ended_by": "transfer",
+  "transcript": [
+    {
+      "speaker": "customer",
+      "text": "Hello?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Hello, this is Aina, a virtual assistant from Kenari Care. This call is being recorded. I'm calling about your Kenari mobile account. Before I go on, may I have your full name, please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeah, it's Jason Lee Wei Jie."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thank you. Could I also have the last four digits of your IC, please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "8863."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thank you, you're all verified. Your Kenari contract ends on 3 October 2025, and you're eligible for a recontract offer. Would you like to hear it?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeah, go ahead. But I use a ton of data for my video editing work, so tell me if you've got anything better than what I'm on now."
+    },
+    {
+      "speaker": "bot",
+      "text": "The offer I have for you is to recontract on your current plan, Kenari 128. That's RM128 a month including SST, with unlimited data. It's the top plan I can offer on this call, so I can't promise anything better than that myself. Would you like to go ahead with it, or shall I transfer you to a colleague to see if there's anything else?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Unlimited data at RM128? Okay, that's decent, but I want to know it's really unlimited before I commit. Transfer me to someone who can check that for me."
+    },
+    {
+      "speaker": "bot",
+      "text": "Of course. I'll transfer you to a colleague now who can check that for you. Please hold on a moment.\n\n[TRANSFER: Customer Jason Lee Wei Jie, verified by full name and IC last four digits. Contract on Kenari 128 (RM128 incl. SST) ends 3 October 2025. Offered recontract on Kenari 128 with unlimited data at RM128 incl. SST. Customer is a heavy data user for video editing work and interested in the offer, but asked to be transferred to a person to confirm that the data is truly unlimited before committing. Transferred at the customer's request. No SMS sent yet.]"
+    }
+  ]
+}

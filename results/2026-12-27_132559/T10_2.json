@@ -1,0 +1,40 @@
+{
+  "id": "T10",
+  "name": "Kenari 128 heavy user asks for something better",
+  "turns": 4,
+  "ended_by": "transfer",
+  "transcript": [
+    {
+      "speaker": "customer",
+      "text": "Hello?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Hello, this is Aina, a virtual assistant from Kenari Care. This call is recorded. I'm calling about your Kenari mobile account. For security, may I have your full name and the last four digits of your IC, please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeah, hi. It's Jason Lee Wei Jie, and the last four digits of my IC are 8863."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thank you, you're verified. Your Kenari contract ends on 3 October 2025, and you're eligible for a recontract offer. Is it okay if I share it with you?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeah, go ahead. But quickly, I use a ton of data for my video editing work, so I need to know if you've got anything better than what I'm on now."
+    },
+    {
+      "speaker": "bot",
+      "text": "Got it. Your current Kenari 128 is already the top plan I have, with unlimited data. The offer is to recontract on it at RM128 a month, including SST. I don't have a higher plan to offer, but if you'd like, I can transfer you to a colleague to check other options. Would you like to go ahead with the recontract?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Wait, unlimited data on the 128? Okay, but I'm not recontracting before I know if there's something faster or with better speeds. Yeah, transfer me to someone who can check the other options."
+    },
+    {
+      "speaker": "bot",
+      "text": "Sure, I'll transfer you to a colleague now who can check that for you. Please hold on a moment.\n\n[TRANSFER: Customer Jason Lee Wei Jie, verified with full name and IC last four digits. Currently on Kenari 128 (unlimited data, RM128 incl. SST), contract ends 3 October 2025. Offered recontract on Kenari 128 at RM128 incl. SST. Customer has not accepted. Customer is a heavy data user for video editing work and asked for a human to check for faster speeds or a better plan than Kenari 128, which Aina could not offer. No open complaint.]"
+    }
+  ]
+}

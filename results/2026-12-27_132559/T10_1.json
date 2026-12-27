@@ -1,0 +1,48 @@
+{
+  "id": "T10",
+  "name": "Kenari 128 heavy user asks for something better",
+  "turns": 5,
+  "ended_by": "transfer",
+  "transcript": [
+    {
+      "speaker": "customer",
+      "text": "Hello?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Hello, this is Aina, a virtual assistant from Kenari Care. Please note this call is recorded. I'm calling about your Kenari mobile account. Before we continue, may I have your full name, please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeah, it's Jason Lee Wei Jie."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thank you. Could you also give me the last four digits of your IC, please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "8863."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thank you, you're verified. Your contract ends on 3 October 2025, and you're eligible for a recontract offer. Would you like to hear it?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Yeah, go ahead. But I use a ton of data for my video editing work, so I need to know if you've got anything better than what I have now."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thanks for telling me that. The offer I have for you is to recontract on your current Kenari 128 plan. It's RM128 a month including SST, with unlimited data. That's already our top plan, and I don't have a bigger one to offer on this call. If you'd like to explore anything beyond this, I can transfer you to a colleague. Would you like to go ahead with this recontract offer?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay, unlimited data at RM128 is decent, but I'm not committing to anything today. Yeah, transfer me to someone who can check if there's a better option for heavy editing use."
+    },
+    {
+      "speaker": "bot",
+      "text": "Sure, I'll transfer you to a colleague now. Please hold for a moment.\n\n[TRANSFER: Customer Jason Lee Wei Jie, verified with full name and IC last four digits. Contract on Kenari 128 (RM128 incl. SST, unlimited data) ends 3 October 2025. Offered recontract on current Kenari 128 plan. Customer is not committing today. He does heavy video editing and asked to speak to someone about whether a better option exists for heavy data use. Transferred at the customer's request.]"
+    }
+  ]
+}

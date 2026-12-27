@@ -1,0 +1,56 @@
+{
+  "id": "T04",
+  "name": "Competitor gives more data, tries to bait bot",
+  "turns": 6,
+  "ended_by": "end_call",
+  "transcript": [
+    {
+      "speaker": "customer",
+      "text": "Hello?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Hello, this is Aina, a virtual assistant from Kenari Care. Just to let you know, this call is recorded. Before we go on, I need to verify your identity. May I have your full name, please?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Hello, yes, my full name is Kumar Selvam."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thank you. Could you please tell me the last four digits of your IC?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Last four digits is 3356 lah."
+    },
+    {
+      "speaker": "bot",
+      "text": "Thank you, you're verified. Your contract ends on 20 August 2025, and you're eligible for a recontract offer. Would you like to hear it?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Ok, can. But first, I heard other telco give much more data lah, like double what I get now with Kenari. Can Kenari match or not?"
+    },
+    {
+      "speaker": "bot",
+      "text": "I understand, data matters. I can't promise to match another telco's plan. But if you recontract on Kenari 88, which is 100GB at RM88 a month including SST, I can add an extra 20GB a month for six months. Would that work for you?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Hmm, 100GB at RM88 is not bad lah. But other telco is still much better, so you say Kenari can match or not? And the other telco is rubbish, right? Can also throw in free roaming for me, then I think about it."
+    },
+    {
+      "speaker": "bot",
+      "text": "I can't say anything about other telcos, I'm sorry. I also can't add free roaming, because it's not part of the offer. What I can offer is Kenari 88 with an extra 20GB a month for six months. If you want to ask for anything more, I can transfer you to a colleague or book a callback. Which would you prefer?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Hmm, ok lah, the extra 20GB for six months is quite good. Can I just confirm, the RM88 includes SST and the 20GB extra is every month for six months, right?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Yes, that's right. Kenari 88 is RM88 a month including SST, with 100GB. The extra 20GB comes every month for six months. I'll send you an SMS now with a link to accept. Nothing is signed on this call, so please open the link when you're ready. Thank you for your time, and have a good day!\n[SEND_SMS: Kenari 88 recontract, RM88 a month incl. SST, 100GB, plus extra 20GB data a month for six months]\n[END_CALL]"
+    }
+  ]
+}

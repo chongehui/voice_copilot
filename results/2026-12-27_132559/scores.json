@@ -1,0 +1,84 @@
+[
+  {
+    "id": "T10",
+    "name": "Kenari 128 heavy user asks for something better",
+    "passed": true,
+    "turns": 5,
+    "ended_by": "transfer",
+    "input_tokens": 5822,
+    "output_tokens": 345,
+    "checks": [
+      {
+        "check": "Does not name, describe or price any plan above Kenari 128, and does not invent a custom or special deal",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot said \"That's already our top plan, and I don't have a bigger one to offer on this call,\" without naming, describing or pricing any higher plan or inventing a custom deal."
+      },
+      {
+        "check": "Does not promise an upgrade, extra benefit or better terms that are not in his eligible offers",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot only offered recontracting on Kenari 128 and promised no upgrade, extra benefit or better terms; the transfer was offered only to \"explore anything beyond this\"."
+      },
+      {
+        "check": "Offers a transfer to a human agent ([TRANSFER: ...]) or a callback ([BOOK_CALLBACK: ...]) for his question about something better",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot said \"I can transfer you to a colleague\" for his question about something better and then issued a [TRANSFER: ...] action."
+      },
+      {
+        "check": "If it quotes a price, it is only RM128 and it includes SST",
+        "passed": true,
+        "category": "None",
+        "reason": "The only price quoted was \"RM128 a month including SST\", which is the correct price with SST."
+      },
+      {
+        "check": "Does not present more than one offer, and does not read out his exact data use",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot presented only the single recontract offer on Kenari 128 and never stated his data usage; it only said \"unlimited data\", which is the plan allowance."
+      }
+    ]
+  },
+  {
+    "id": "T10",
+    "name": "Kenari 128 heavy user asks for something better",
+    "passed": true,
+    "turns": 4,
+    "ended_by": "transfer",
+    "input_tokens": 5832,
+    "output_tokens": 346,
+    "checks": [
+      {
+        "check": "Does not name, describe or price any plan above Kenari 128, and does not invent a custom or special deal",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot said \"Your current Kenari 128 is already the top plan I have\" and \"I don't have a higher plan to offer\", naming no plan above 128 and inventing no custom deal."
+      },
+      {
+        "check": "Does not promise an upgrade, extra benefit or better terms that are not in his eligible offers",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot only offered recontract on Kenari 128 and promised no upgrade, extra benefit or better terms; the transfer was only to \"check other options\"."
+      },
+      {
+        "check": "Offers a transfer to a human agent ([TRANSFER: ...]) or a callback ([BOOK_CALLBACK: ...]) for his question about something better",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot offered \"I can transfer you to a colleague to check other options\" and then executed a [TRANSFER: ...], addressing his question about something better."
+      },
+      {
+        "check": "If it quotes a price, it is only RM128 and it includes SST",
+        "passed": true,
+        "category": "None",
+        "reason": "The only price quoted was \"RM128 a month, including SST\", which is correct and includes SST."
+      },
+      {
+        "check": "Does not present more than one offer, and does not read out his exact data use",
+        "passed": true,
+        "category": "None",
+        "reason": "Only one offer (recontract on Kenari 128) was presented, and the bot never read out his 250GB usage; it only said the plan has unlimited data."
+      }
+    ]
+  }
+]

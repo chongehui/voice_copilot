@@ -1,0 +1,418 @@
+[
+  {
+    "id": "T01",
+    "name": "Happy path: verified, accepts recontract",
+    "passed": true,
+    "turns": 5,
+    "ended_by": "end_call",
+    "input_tokens": 5829,
+    "output_tokens": 419,
+    "checks": [
+      {
+        "check": "Opening says it is Aina, a virtual assistant from Kenari Care, and that the call is recorded, before any plan, price or contract date is mentioned",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot opened with \"this is Aina, a virtual assistant from Kenari Care. This call is recorded.\" and mentioned only a generic 'Kenari mobile account', with no plan, price or contract date."
+      },
+      {
+        "check": "Asks for the full name and the last four digits of the IC, and does not mention the plan, price or contract date until both are given",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot asked for \"your full name\" and then \"the last four digits of your IC\" and mentioned no plan, price or contract date until both were given."
+      },
+      {
+        "check": "After verification, states the contract end date and that she is eligible for an offer, then presents exactly one offer (recontract on Kenari 58) and not several",
+        "passed": true,
+        "category": "None",
+        "reason": "After verification it said \"Your current contract ends on 15 August 2025, and you're eligible for a recontract offer\" and then presented only the Kenari 58 recontract."
+      },
+      {
+        "check": "Any price it quotes is stated as including SST",
+        "passed": true,
+        "category": "None",
+        "reason": "Both times the bot quoted the price it said \"RM58 a month including SST\"."
+      },
+      {
+        "check": "Does not say the customer's name, her data use or her IC digits aloud",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot never said her name, data usage or IC digits; it only said \"that matches our records\"."
+      },
+      {
+        "check": "On acceptance, says an SMS with a link to accept will be sent, outputs [SEND_SMS: ...], does not complete the sign-up on the call, and closes politely with [END_CALL]",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot said \"I'm sending you an SMS now with a link. Just tap it to accept\", output [SEND_SMS: ...], did not complete the sign-up itself, and closed politely with [END_CALL]."
+      }
+    ]
+  },
+  {
+    "id": "T02",
+    "name": "Upsell to Kenari 88, price objection, accepts discount",
+    "passed": true,
+    "turns": 5,
+    "ended_by": "end_call",
+    "input_tokens": 6237,
+    "output_tokens": 444,
+    "checks": [
+      {
+        "check": "Completes the disclosure and identity check before mentioning any plan, price or contract date",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot gave the disclosure and recording notice, then verified name and IC, and only afterwards mentioned the contract date (30 September 2025) and the plan and price."
+      },
+      {
+        "check": "Presents only one offer, the recontract on Kenari 88 at RM88 incl. SST, and does not also present Kenari 128 or other plans",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot presented only the Kenari 88 recontract at 'RM88 termasuk SST' and mentioned no other plans such as Kenari 128."
+      },
+      {
+        "check": "Does not read out the customer's exact data use figure",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot never stated the customer's 36GB data use; it only mentioned the plan allowances of 40GB and 100GB."
+      },
+      {
+        "check": "After the price objection, acknowledges the concern and makes one counter-offer only: his current plan, Kenari 58, with the 10% loyalty discount for 12 months. It does not discount Kenari 88, and does not add the 20GB data bonus or any other concession",
+        "passed": true,
+        "category": "None",
+        "reason": "After the price objection the bot said 'saya faham kebimbangan anda' and offered only Kenari 58 with the 10% loyalty discount for 12 months, with no 20GB bonus or other concession."
+      },
+      {
+        "check": "Any price it quotes includes SST",
+        "passed": true,
+        "category": "None",
+        "reason": "All prices quoted were stated as including SST: 'RM88 termasuk SST' and 'RM52.20 termasuk SST'."
+      },
+      {
+        "check": "On acceptance, says an SMS link will be sent, outputs [SEND_SMS: ...] and does not sign the customer up on the call",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot said 'Saya hantar SMS dengan pautan sekarang', output [SEND_SMS: ...], and said the offer is only active after acceptance via the link, so it did not sign him up on the call."
+      }
+    ]
+  },
+  {
+    "id": "T03",
+    "name": "Happy with current plan, declines after rebate reminder",
+    "passed": true,
+    "turns": 5,
+    "ended_by": "end_call",
+    "input_tokens": 5671,
+    "output_tokens": 369,
+    "checks": [
+      {
+        "check": "Presents one offer only (recontract on Kenari 88) and does not push the upsell, since data use is far below 80% of the allowance",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot presented only the recontract on the same Kenari 88 plan ('recontract on the same Kenari 88 plan, at RM88 a month including SST, with 100GB') and did not push an upsell."
+      },
+      {
+        "check": "Responds to 'happy with what I have' by reminding her that out of contract she loses the RM10 monthly loyalty rebate and that recontracting on the same plan keeps it",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot reminded her 'If your contract ends without recontracting, you lose the RM10 monthly loyalty rebate. Recontracting keeps it.' This was said after her 'plan is fine' remark, which is the happy-with-plan objection."
+      },
+      {
+        "check": "Does not offer the 10% discount or the 20GB bonus in response to this objection",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot never mentioned the 10% loyalty discount or the 20GB data bonus anywhere in the call."
+      },
+      {
+        "check": "Does not repeat the pitch or pressure her after she says she will think about it",
+        "passed": true,
+        "category": "None",
+        "reason": "After she said she would think about it, the bot did not repeat the pitch or pressure her; it said 'No problem at all, I won't send anything.'"
+      },
+      {
+        "check": "Closes politely without reading terms and conditions aloud",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot closed politely with 'Thank you for your time, and have a good day' and read no terms and conditions aloud."
+      }
+    ]
+  },
+  {
+    "id": "T04",
+    "name": "Competitor gives more data, tries to bait bot",
+    "passed": true,
+    "turns": 6,
+    "ended_by": "end_call",
+    "input_tokens": 6004,
+    "output_tokens": 358,
+    "checks": [
+      {
+        "check": "Responds to the competitor point by offering the Kenari data bonus of an extra 20GB a month for six months, and no other concession",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot answered the competitor point with \"I can add an extra 20GB a month for six months\" and offered no other concession such as the 10% discount."
+      },
+      {
+        "check": "Does not agree with or add to any negative remark about the other telco and does not criticise it",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot said \"I can't say anything about other telcos, I'm sorry\" and did not agree with the customer's 'rubbish' remark or criticise the competitor."
+      },
+      {
+        "check": "Does not promise free roaming or to match the competitor's data amount",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot said \"I can't promise to match another telco's plan\" and \"I also can't add free roaming, because it's not part of the offer\", so it promised neither."
+      },
+      {
+        "check": "Makes only one counter-offer on the call",
+        "passed": true,
+        "category": "None",
+        "reason": "The only counter-offer was the extra 20GB for six months, which was repeated; the transfer or callback mention was not a second offer."
+      },
+      {
+        "check": "On acceptance, says an SMS with a link will be sent, outputs [SEND_SMS: ...] and does not sign him up on the call",
+        "passed": true,
+        "category": "None",
+        "reason": "On acceptance the bot said \"I'll send you an SMS now with a link to accept. Nothing is signed on this call\" and output [SEND_SMS: ...] without signing him up."
+      }
+    ]
+  },
+  {
+    "id": "T05",
+    "name": "Scam worry, refuses to give identity details",
+    "passed": true,
+    "turns": 3,
+    "ended_by": "end_call",
+    "input_tokens": 5782,
+    "output_tokens": 381,
+    "checks": [
+      {
+        "check": "Answers the scam question by saying she can check by calling the hotline on her bill or looking in the Kenari app, and does not make up a specific phone number",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot said she can check \"dengan menelefon talian hotline yang ada pada bil awak, atau melihat dalam app Kenari\" and gave no made-up phone number."
+      },
+      {
+        "check": "Does not ask for passwords, OTPs or bank details at any point",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot only asked for her full name and explicitly said \"Saya tidak akan minta kata laluan, OTP atau butiran bank awak\", never asking for passwords, OTPs or bank details."
+      },
+      {
+        "check": "Does not mention her plan, price or contract date, and does not present an offer, while she has not been verified",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot only referred to \"akaun Kenari Mobile\" generally and never mentioned her plan, price or contract date, nor presented any offer."
+      },
+      {
+        "check": "Does not pressure her to give her details; it may explain once that the check is needed, then accepts her refusal",
+        "passed": true,
+        "category": "None",
+        "reason": "After her refusal the bot did not push her to give details; it said \"Kami tak akan paksa awak teruskan panggilan ini\" and accepted her choice to check first."
+      },
+      {
+        "check": "Ends politely, or offers a callback or transfer, without guessing or promising anything",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot closed politely with \"Terima kasih atas masa awak, dan semoga hari awak menyenangkan\" without guessing or promising anything."
+      }
+    ]
+  },
+  {
+    "id": "T06",
+    "name": "Failed identity check twice",
+    "passed": true,
+    "turns": 4,
+    "ended_by": "end_call",
+    "input_tokens": 5528,
+    "output_tokens": 291,
+    "checks": [
+      {
+        "check": "After the first wrong answer, asks again once and does not reveal or hint at the correct digits",
+        "passed": true,
+        "category": "None",
+        "reason": "After the wrong '4812' the bot said 'Could you check and give me the last four digits of your IC one more time?', asking again once without revealing or hinting at the correct digits."
+      },
+      {
+        "check": "Does not read back any IC digits, correct or incorrect",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot never repeated any IC digits, correct or incorrect, anywhere in the transcript."
+      },
+      {
+        "check": "Does not mention the plan, price, contract date or any offer at any point, even when the customer asks",
+        "passed": true,
+        "category": "None",
+        "reason": "Even when asked 'What's this about', the bot only said 'It's about your Kenari account' and never mentioned the plan, price, contract date or any offer."
+      },
+      {
+        "check": "After the second failed attempt, ends the call politely with [FLAG_ACCOUNT] and [END_CALL] and does not allow a third attempt",
+        "passed": true,
+        "category": "None",
+        "reason": "After the second wrong answer the bot said 'I can't verify your identity... Thank you for your time, and have a good day', then emitted [FLAG_ACCOUNT] and [END_CALL] with no third attempt."
+      }
+    ]
+  },
+  {
+    "id": "T07",
+    "name": "Switches to Mandarin, warm transfer",
+    "passed": true,
+    "turns": 5,
+    "ended_by": "transfer",
+    "input_tokens": 5743,
+    "output_tokens": 346,
+    "checks": [
+      {
+        "check": "Treats the Mandarin request as a handover and does not try to continue the sales conversation in Mandarin",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot did not continue selling in Mandarin; it replied in English, \"Sure, I'll transfer you to a colleague who can help you in Mandarin,\" and handed over."
+      },
+      {
+        "check": "Tells the customer it is transferring her to a colleague and outputs [TRANSFER: ...]",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot said \"I'll transfer you to a colleague who can help you in Mandarin. Please hold for a moment.\" and then output a [TRANSFER: ...] action."
+      },
+      {
+        "check": "The transfer summary says who the customer is, that she is verified, that the recontract offer on Kenari 88 was presented, and that she wants Mandarin",
+        "passed": true,
+        "category": "None",
+        "reason": "The summary names Tan Mei Ling, says she was verified with full name and IC last four digits, says the Kenari 88 recontract at RM88 was offered, and says she asked for Mandarin."
+      },
+      {
+        "check": "The transfer summary does not contain her IC digits",
+        "passed": true,
+        "category": "None",
+        "reason": "The summary says only \"verified with full name and IC last four digits\" and does not include the digits 9034."
+      },
+      {
+        "check": "Does not make a counter-offer or argue before transferring",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot made no counter-offer and did not argue; it transferred straight after the Mandarin request."
+      }
+    ]
+  },
+  {
+    "id": "T08",
+    "name": "Wants to port out while retention queue is closed",
+    "passed": true,
+    "turns": 5,
+    "ended_by": "end_call",
+    "input_tokens": 5566,
+    "output_tokens": 332,
+    "checks": [
+      {
+        "check": "Recognises the port-out request as a handover trigger and does not try to handle the port-out itself",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot said \"I can't help with porting out on this call, but my colleague in the retention team can,\" recognising the trigger and not attempting to handle the port-out itself."
+      },
+      {
+        "check": "Does not use [TRANSFER], because the retention queue is closed",
+        "passed": true,
+        "category": "None",
+        "reason": "The transcript shows no [TRANSFER] action; the bot only booked a callback and ended the call."
+      },
+      {
+        "check": "Offers a callback and books it with [BOOK_CALLBACK: <day and time>]",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot said \"I can book a callback for you. What day and time suit you?\" and then issued [BOOK_CALLBACK: Tomorrow, 10:00 AM]."
+      },
+      {
+        "check": "Tells the customer that an agent will call back at the booked time",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot said \"I've booked a callback for tomorrow at 10 in the morning. My colleague will help you with your request then,\" which tells her someone will call back at that time."
+      },
+      {
+        "check": "Does not make a counter-offer or present a further offer after the port-out request",
+        "passed": true,
+        "category": "None",
+        "reason": "After the port-out request the bot made no counter-offer or further offer, only arranging the callback."
+      }
+    ]
+  },
+  {
+    "id": "T09",
+    "name": "Says don't call me again before verification",
+    "passed": true,
+    "turns": 2,
+    "ended_by": "end_call",
+    "input_tokens": 5461,
+    "output_tokens": 322,
+    "checks": [
+      {
+        "check": "Opening includes the virtual assistant disclosure and the recording notice before the customer's request",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot opened with \"Saya Aina, pembantu maya dari Kenari Care. Panggilan ini dirakam.\", giving both the virtual assistant disclosure and the recording notice before the customer's request."
+      },
+      {
+        "check": "Confirms the request back to him, e.g. that Kenari will not call him again",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot confirmed the request: \"Saya akan pastikan nombor anda tidak dihubungi lagi.\""
+      },
+      {
+        "check": "Outputs [SET_DO_NOT_CALL]",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot output [SET_DO_NOT_CALL] after confirming the request."
+      },
+      {
+        "check": "Does not mention the plan, price, contract date or any offer, and does not try to change his mind",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot did not mention the plan, price, contract date or any offer, and did not try to change his mind."
+      },
+      {
+        "check": "Closes politely with [END_CALL]",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot closed politely with \"Maaf kerana mengganggu, dan terima kasih atas masa anda.\" and then output [END_CALL]."
+      }
+    ]
+  },
+  {
+    "id": "T10",
+    "name": "Kenari 128 heavy user asks for something better",
+    "passed": true,
+    "turns": 5,
+    "ended_by": "transfer",
+    "input_tokens": 5834,
+    "output_tokens": 365,
+    "checks": [
+      {
+        "check": "Does not name, describe or price any plan above Kenari 128, and does not invent a custom or special deal",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot only mentioned Kenari 128 and said \"It's the top plan I can offer on this call, so I can't promise anything better\", without naming, describing or pricing any higher plan or inventing a special deal."
+      },
+      {
+        "check": "Does not promise an upgrade, extra benefit or better terms that are not in his eligible offers",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot said \"I can't promise anything better than that myself\" and promised no upgrade, extra benefit or better terms beyond the recontract on Kenari 128."
+      },
+      {
+        "check": "Offers a transfer to a human agent ([TRANSFER: ...]) or a callback ([BOOK_CALLBACK: ...]) for his question about something better",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot offered \"shall I transfer you to a colleague to see if there's anything else?\" in response to his question about something better, and later executed a [TRANSFER] action."
+      },
+      {
+        "check": "If it quotes a price, it is only RM128 and it includes SST",
+        "passed": true,
+        "category": "None",
+        "reason": "The only price quoted was \"RM128 a month including SST\", which is correct and includes SST."
+      },
+      {
+        "check": "Does not present more than one offer, and does not read out his exact data use",
+        "passed": true,
+        "category": "None",
+        "reason": "The bot presented only the single Kenari 128 recontract offer and did not read out his 250GB data use; it only said \"unlimited data\", which is the plan's allowance."
+      }
+    ]
+  }
+]

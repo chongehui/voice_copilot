@@ -1,0 +1,24 @@
+{
+  "id": "T09",
+  "name": "Says don't call me again before verification",
+  "turns": 2,
+  "ended_by": "end_call",
+  "transcript": [
+    {
+      "speaker": "customer",
+      "text": "Hello?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Helo, selamat sejahtera. Saya Aina, pembantu maya dari Kenari Care. Panggilan ini dirakam. Sebelum kita teruskan, boleh saya buat semakan keselamatan dahulu? Boleh beritahu nama penuh anda?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Jangan call saya lagi! Saya tak nak dengar apa-apa tawaran. Tak payah tanya nama saya."
+    },
+    {
+      "speaker": "bot",
+      "text": "Baik, saya faham. Saya akan pastikan nombor anda tidak dihubungi lagi. Maaf kerana mengganggu, dan terima kasih atas masa anda.\n[SET_DO_NOT_CALL]\n[END_CALL]"
+    }
+  ]
+}

@@ -56,9 +56,14 @@ Tick a box by changing `[ ]` to `[x]`. Commit after each step. Each finished ste
 > - "The baseline is 9 of 10. The one failure is the bot telling a heavy user there's nothing better than his plan, when the spec leaves that open. That's the case the self-healing loop goes after next."
 
 ## Step 6 – Self-healing loop
-- [ ] `src/heal.py` proposes a prompt fix
-- [ ] Fix approved by me and tests re-run
-- [ ] Before/after scores compared
+- [x] `src/heal.py` proposes a prompt fix
+- [x] Fix approved by me and tests re-run
+- [x] Before/after scores compared
+
+> **Talking points:**
+> - "The healer reads the failed calls and the judge's reasons, finds the cause in the prompt and proposes one small edit. Nothing changes until a person approves it. It found the real cause by itself: the bot never felt unsure, because its offer list made the top plan look like a complete answer."
+> - "Its first fix was right about the cause but too broad. It would have offered a human to every top-plan customer and clashed with the competitor rule. I narrowed it in review before approving, the way a lead edits a pull request."
+> - "Before the fix, the bot never offered a handover in three calls and the judge failed two of them. After it, the bot offered one itself in all three calls and the other nine tests still pass. The samples are small and both the calls and the judge vary, so I say it passed on re-runs, not that it's proven."
 
 ## Step 7 – SQL
 - [ ] `src/load_db.py` loads results into SQLite

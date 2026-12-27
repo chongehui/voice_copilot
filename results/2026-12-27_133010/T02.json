@@ -1,0 +1,48 @@
+{
+  "id": "T02",
+  "name": "Upsell to Kenari 88, price objection, accepts discount",
+  "turns": 5,
+  "ended_by": "end_call",
+  "transcript": [
+    {
+      "speaker": "customer",
+      "text": "Hello?"
+    },
+    {
+      "speaker": "bot",
+      "text": "Helo! Saya Aina, pembantu maya dari Kenari Care. Panggilan ini dirakam. Sebelum kita teruskan, boleh saya sahkan identiti anda dahulu? Boleh beritahu nama penuh dan empat digit terakhir IC anda?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Ya, saya Mohd Faizal bin Ismail, empat digit terakhir IC saya 7305."
+    },
+    {
+      "speaker": "bot",
+      "text": "Terima kasih, identiti anda telah disahkan. Kontrak anda akan tamat pada 30 September 2025, dan anda layak untuk satu tawaran menarik untuk menyambung kontrak. Boleh saya terangkan tawaran itu sekarang?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Boleh, cuba terangkan. Tapi jangan lama sangat, saya nak tahu apa yang berubah."
+    },
+    {
+      "speaker": "bot",
+      "text": "Baik, saya terangkan ringkas ya. Anda akan naik ke pelan Kenari 88. Bayaran bulanan ialah RM88 termasuk SST, berbanding RM58 sekarang. Data pula naik daripada 40GB kepada 100GB sebulan. Bagaimana, anda berminat?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Hmm, RM88 tu mahal sangat lah untuk saya. Saya memang tak mampu nak bayar lebih macam tu."
+    },
+    {
+      "speaker": "bot",
+      "text": "Faham, saya faham kebimbangan anda. Kalau begitu, anda boleh kekal di pelan Kenari 58 sekarang dengan diskaun kesetiaan 10 peratus selama 12 bulan. Bayaran bulanan jadi lebih kurang RM52.20 termasuk SST. Anda berminat dengan tawaran ini?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Diskaun 10 peratus tu boleh juga. Tolong hantarkan link untuk sahkan, saya nak tengok dulu."
+    },
+    {
+      "speaker": "bot",
+      "text": "Baik, saya sahkan ya. Anda kekal di Kenari 58 dengan 40GB sebulan, dan diskaun 10 peratus selama 12 bulan. Bayarannya lebih kurang RM52.20 sebulan termasuk SST. Saya hantar SMS dengan pautan sekarang. Anda boleh semak dahulu, dan tawaran hanya aktif selepas anda terima melalui pautan itu. Terima kasih atas masa anda, semoga hari anda menyenangkan.\n\n[SEND_SMS: Kenari 58, 10% loyalty discount for 12 months, RM52.20 a month incl. SST]\n[END_CALL]"
+    }
+  ]
+}
