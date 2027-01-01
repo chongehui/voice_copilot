@@ -224,3 +224,6 @@ __marimo__/
 
 # Private working notes (not for the public repo)
 notes/
+
+# Database built from the scores.json files (rebuild with: python src/load_db.py)
+results/calls.db

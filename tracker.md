@@ -66,8 +66,12 @@ Tick a box by changing `[ ]` to `[x]`. Commit after each step. Each finished ste
 > - "Before the fix, the bot never offered a handover in three calls and the judge failed two of them. After it, the bot offered one itself in all three calls and the other nine tests still pass. The samples are small and both the calls and the judge vary, so I say it passed on re-runs, not that it's proven."
 
 ## Step 7 – SQL
-- [ ] `src/load_db.py` loads results into SQLite
-- [ ] `sql/queries.sql`: pass rate by scenario; most common failure reason; average turns per call
+- [x] `src/load_db.py` loads results into SQLite
+- [x] `sql/queries.sql`: pass rate by scenario; most common failure reason; average turns per call
+
+> **Talking points:**
+> - "I loaded every scored call into a small database, so I can ask questions in SQL instead of rereading transcripts. It shows the failing scenario going from one pass in three to three in three, while the other nine held."
+> - "I always show the number of calls next to the pass rate. Nine scenarios say 100%, but each was run only once on each version of the prompt. The tenth shows why that matters: before the fix, the bot made the same mistake in all three calls and the judge still passed one of them. If I'd run it once and landed on that pass, the table would have said 100% and hidden the problem. So 100% of one call is a good sign, not proof. Before going live I'd run every scenario many more times and agree the pass mark with the client."
 
 ## Step 8 – Measure (skipped: focus is the self-healing loop)
 - [ ] Timed writing spec + prompt by hand
